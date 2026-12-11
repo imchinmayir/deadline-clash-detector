@@ -1,0 +1,23 @@
+# Color palette: Ink Navy #1B2A3D, Parchment Cream #EDE3C8, Burgundy Leather #5C1F2E
+[theme]
+base = "light"
+primaryColor = "#5C1F2E"
+backgroundColor = "#EDE3C8"
+secondaryBackgroundColor = "#E2D6B4"
+textColor = "#1B2A3D"
+linkColor = "#5C1F2E"
+borderColor = "#C9BC98"
+redColor = "#5C1F2E"
+orangeColor = "#B5651D"
+yellowColor = "#C79A3B"
+greenColor = "#4F7A6B"
+blueColor = "#3E6A8A"
+violetColor = "#6B5B7B"
+
+[theme.sidebar]
+backgroundColor = "#1B2A3D"
+secondaryBackgroundColor = "#2A3B52"
+textColor = "#EDE3C8"
+primaryColor = "#EDE3C8"
+linkColor = "#EDE3C8"
+borderColor = "#3B4D66"
